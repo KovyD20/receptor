@@ -28,3 +28,12 @@ Thumbs.db
 
 # Tool output
 .playwright-mcp/
+
+# Secrets and local environment files (templates such as .env.example stay tracked)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+service-account*.json
