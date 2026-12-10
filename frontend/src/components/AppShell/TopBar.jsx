@@ -20,7 +20,7 @@ export default function TopBar({
     <header className="topbar">
       <div className="topbar-main">
         <div className="brand">
-          <div className="brand-mark">R</div>
+          <img className="brand-mark" src="/favicon.svg" alt="" />
           <div className="brand-name">
             {isMobile ? SCREEN_TITLES[tab] : "Recept Operációs Rendszer"}
           </div>

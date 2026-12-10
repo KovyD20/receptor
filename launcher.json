@@ -1,0 +1,8 @@
+{
+  "web": {
+    "url": "https://receptor-project.vercel.app/",
+    "apis": [
+      { "name": "receptor API", "url": "https://smart-kitchen-api-v03u.onrender.com/health" }
+    ]
+  }
+}

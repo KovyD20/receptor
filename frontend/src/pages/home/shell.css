@@ -39,19 +39,12 @@
 }
 
 .brand-mark {
+  display: block;
   width: 34px;
   height: 34px;
   flex: none;
-  border-radius: 999px;
-  background: var(--brand);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 15px;
-  color: #fff;
-  box-shadow: 0 0 14px rgba(193, 18, 31, 0.6);
+  border-radius: 8px;
+  box-shadow: 0 0 14px rgba(193, 18, 31, 0.5);
 }
 
 .brand-name {

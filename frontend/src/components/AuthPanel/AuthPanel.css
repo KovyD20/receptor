@@ -28,18 +28,12 @@
 }
 
 .auth-brand-mark {
+  display: block;
   width: 40px;
   height: 40px;
-  border-radius: 999px;
-  background: var(--brand);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 18px;
-  color: #fff;
-  box-shadow: 0 0 16px rgba(193, 18, 31, 0.6);
+  flex: none;
+  border-radius: 9px;
+  box-shadow: 0 0 16px rgba(193, 18, 31, 0.5);
 }
 
 .auth-title {

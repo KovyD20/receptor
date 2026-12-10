@@ -53,7 +53,7 @@ export default function AuthPanel() {
       </div>
 
       <div className="auth-brand">
-        <div className="auth-brand-mark">R</div>
+        <img className="auth-brand-mark" src="/favicon.svg" alt="" />
         <h1 className="auth-title">Recept Operációs Rendszer</h1>
       </div>
 
